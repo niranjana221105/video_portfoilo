@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #FF2A2A;
+  --color-brand-dark: #111111;
+  --color-brand-darker: #0a0a0a;
+  --color-brand-card: #1e1e1e;
+  
+  --font-sans: 'Inter', sans-serif;
+  --font-outfit: 'Outfit', sans-serif;
+  --font-playfair: 'Playfair Display', serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-black text-white overflow-x-hidden;
+  }
+}
+
+/* Text outline effects */
+.text-stroke-white {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.85);
+  color: transparent;
+  text-shadow: none;
+}
+
+.text-stroke-black {
+  -webkit-text-stroke: 1.5px rgba(17, 17, 17, 0.9);
+  color: transparent;
+  text-shadow: none;
+}
+
+/* Premium micro-interactions and transitions */
+.transition-glow {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom grid background */
+.grid-pattern {
+  background-size: 50px 50px;
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+}
+
+/* Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+::-webkit-scrollbar-thumb {
+  background: #FF2A2A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e02424;
+}
+
+/* Dynamic glow effect */
+.glow-red {
+  box-shadow: 0 0 25px rgba(255, 42, 42, 0.45);
+}
+
+.glow-red-hover:hover {
+  box-shadow: 0 0 35px rgba(255, 42, 42, 0.65);
+}
+
+.glow-white-hover:hover {
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
+}
