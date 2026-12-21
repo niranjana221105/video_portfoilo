@@ -8,8 +8,10 @@ export default function Navbar() {
   const menuItems = [
     { name: "Home", href: "#home" },
     { name: "About", href: "#about" },
+    { name: "Skills", href: "#skills" },
+    { name: "Experience", href: "#experience" },
     { name: "Projects", href: "#projects" },
-    { name: "Process", href: "#process" },
+    { name: "Contact", href: "#contact" },
   ];
 
   return (
@@ -26,12 +28,12 @@ export default function Navbar() {
         </a>
 
         {/* Center: Navigation Links (Desktop) */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-3 lg:gap-6">
           {menuItems.map((item) => (
             <a
               key={item.name}
               href={item.href}
-              className="relative text-sm font-medium tracking-wide text-gray-300 hover:text-white transition-colors duration-200 group py-1"
+              className="relative text-xs lg:text-sm font-medium tracking-wide text-gray-300 hover:text-white transition-colors duration-200 group py-1"
             >
               {item.name}
               <span className="absolute bottom-0 left-0 w-0 h-[2px] bg-[#FF2A2A] transition-all duration-300 group-hover:w-full" />

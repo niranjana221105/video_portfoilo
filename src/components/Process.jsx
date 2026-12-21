@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 
-const ProcessCard = ({ num, title, description, rotationClass, alignLeft }) => {
+const ProcessCard = ({ num, date, title, description, rotationClass, alignLeft }) => {
   return (
     <div className={`w-full flex ${alignLeft ? "justify-start md:pr-12" : "justify-end md:pl-12"} my-8`}>
       <motion.div
@@ -34,7 +34,7 @@ const ProcessCard = ({ num, title, description, rotationClass, alignLeft }) => {
         <div className="flex justify-between items-center mb-6">
           <span className="text-4xl font-black font-outfit opacity-20">{num}</span>
           <span className="text-xs font-bold tracking-widest uppercase py-1 px-3 rounded-full border border-current/25 bg-current/5">
-            STEP {num}
+            {date}
           </span>
         </div>
 
@@ -44,9 +44,9 @@ const ProcessCard = ({ num, title, description, rotationClass, alignLeft }) => {
         </h3>
 
         {/* Description */}
-        <p className="text-sm font-normal leading-relaxed opacity-85">
+        <div className="text-sm font-normal leading-relaxed opacity-85">
           {description}
-        </p>
+        </div>
 
         {/* Decorative corner block */}
         <div className="absolute right-0 bottom-0 w-8 h-8 bg-current opacity-10 rounded-tl-2xl" />
@@ -57,7 +57,7 @@ const ProcessCard = ({ num, title, description, rotationClass, alignLeft }) => {
 
 export default function Process() {
   return (
-    <section id="process" className="relative bg-white text-black py-28 px-6 grid-pattern overflow-hidden">
+    <section id="experience" className="relative bg-white text-black py-28 px-6 grid-pattern overflow-hidden">
       
       {/* Container */}
       <div className="max-w-6xl mx-auto relative z-10">
@@ -65,13 +65,13 @@ export default function Process() {
         {/* Header Block */}
         <div className="text-center max-w-2xl mx-auto mb-20 relative">
           <span className="inline-block text-xs font-bold tracking-widest text-white bg-[#FF2A2A] px-4 py-1.5 rounded-full uppercase mb-4">
-            How I Work
+            My Journey
           </span>
           <h2 className="text-4xl md:text-5xl font-black tracking-tighter font-outfit uppercase leading-[0.95] mb-6">
-            Let me show you how I turn ideas into real digital products.
+            Education & Experience
           </h2>
           <p className="text-gray-500 font-light text-base leading-relaxed">
-            I combine logical software development with user-centric visual interfaces, following a disciplined path from research to deployment.
+            A snapshot of my academic background and hands-on data science experience.
           </p>
 
           {/* Hand-Drawn Sketch Arrow SVG */}
@@ -92,40 +92,58 @@ export default function Process() {
           {/* Timeline Cards Container */}
           <div className="relative flex flex-col gap-4">
             
-            {/* Card 1: Research - Top Right / Slight Clockwise */}
             <ProcessCard 
               num="01" 
-              title="Research" 
-              description="Deep dive into problem domains, user behavior, and system constraints. Setting goals, mapping UX journeys, and validating tech feasibility (OCR algorithms, data libraries)." 
+              date="2023 – Present"
+              title="B.E. Computer Science and Engineering"
+              description={<>
+                <p className="font-semibold">Rathinam Technical Campus, Coimbatore</p>
+                <p className="mt-2">CGPA: 9.00</p>
+              </>}
               rotationClass="transform md:rotate-1" 
               alignLeft={false} 
             />
 
-            {/* Card 2: Design - Left Side / Slight Counter-Clockwise */}
             <ProcessCard 
               num="02" 
-              title="Design" 
-              description="Crafting custom visual guidelines, responsive wireframes, and high-fidelity interactive prototypes in Figma. Establishing font hierarchies, editorial grid layouts, and color themes." 
+              date="2022 – 2023"
+              title="Higher Secondary"
+              description={<>
+                <p className="font-semibold">Oxford Matric Higher Secondary School, Tenkasi</p>
+                <p className="mt-2">Percentage: 86.83%</p>
+              </>}
               rotationClass="transform md:-rotate-1" 
               alignLeft={true} 
             />
 
-            {/* Card 3: Build - Right Side / Slight Clockwise */}
-            <ProcessCard 
-              num="03" 
-              title="Build" 
-              description="Translating layout systems into clean, modular, and optimized code in Python, Java, or HTML/CSS/React. Setting up backend automation scripts, cloud architecture (AWS/Azure), and unit tests." 
-              rotationClass="transform md:rotate-2" 
-              alignLeft={false} 
+            <ProcessCard
+              num="03"
+              date="November 2026 – Present"
+              title="AI Developer Intern"
+              description={<>
+                <p className="font-semibold">ISM Data Technology – Tenkasi</p>
+                <ul className="mt-3 list-disc space-y-2 pl-5">
+                  <li>Working on AI-driven application development by exploring machine learning concepts and integrating intelligent solutions into real-world applications.</li>
+                  <li>Assisting in building and improving AI-powered features through Python programming, data processing, API integration, and application testing.</li>
+                </ul>
+              </>}
+              rotationClass="transform md:rotate-2"
+              alignLeft={false}
             />
 
-            {/* Card 4: Launch - Bottom Left / Slight Counter-Clockwise */}
             <ProcessCard 
               num="04" 
-              title="Launch" 
-              description="Running cross-browser verification, optimizing load times, launching live web pages, and packaging systems for production deployment. Ensuring seamless handover and reviews." 
-              rotationClass="transform md:-rotate-1" 
-              alignLeft={true} 
+              date="January 2026 – June 2026"
+              title="Data Science Intern"
+              description={<>
+                <p className="font-semibold">Sabudh Foundation — Remote, Punjab</p>
+                <ul className="mt-3 list-disc space-y-2 pl-5">
+                  <li>Analyzed and cleaned datasets using Python, Pandas, and NumPy to prepare data for modeling.</li>
+                  <li>Built and evaluated machine learning models to generate insights from real-world data.</li>
+                </ul>
+              </>}
+              rotationClass="transform md:rotate-2"
+              alignLeft={true}
             />
 
           </div>
@@ -140,7 +158,7 @@ export default function Process() {
             viewport={{ once: true }}
             className="text-3xl md:text-4xl font-bold font-playfair italic text-[#FF2A2A] transform -rotate-2 select-none"
           >
-            Ready to deliver!
+            Growing with every experience.
           </motion.p>
         </div>
 

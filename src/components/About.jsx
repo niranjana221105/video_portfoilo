@@ -10,20 +10,28 @@ const SparkleStar = ({ className }) => (
 export default function About() {
   const skillCategories = [
     {
-      title: "Programming & Querying",
-      skills: ["Java", "Python", "SQL", "Javascript"]
+      title: "Programming Languages",
+      skills: ["Java", "Python", "SQL", "JavaScript"]
     },
     {
-      title: "Databases & Core Subjects",
-      skills: ["PostgreSQL", "Data Structures & Algorithms", "OOPs"]
+      title: "Web Technologies",
+      skills: ["HTML", "CSS"]
     },
     {
-      title: "Web & Design Tools",
-      skills: ["HTML", "CSS", "Figma", "Power BI"]
+      title: "Database",
+      skills: ["PostgreSQL", "MongoDB"]
     },
     {
       title: "Tools & Platforms",
-      skills: ["Git", "GitHub", "Jupyter Notebook"]
+      skills: ["Git", "GitHub", "Figma", "Jupyter Notebook", "Power BI"]
+    },
+    {
+      title: "Core Subjects",
+      skills: ["Data Structures and Algorithms", "Object-Oriented Programming"]
+    },
+    {
+      title: "Soft Skills",
+      skills: ["Team Collaboration", "Time Management", "Adaptability", "Leadership"]
     }
   ];
 
@@ -72,19 +80,19 @@ export default function About() {
           >
             {/* ID Barcode Header */}
             <div className="w-full flex justify-between items-center border-b border-zinc-800 pb-3 mb-4">
-              <span className="text-[9px] tracking-widest text-[#FF2A2A] font-bold">RTC CS PORTFOLIO</span>
+              <span className="text-[9px] tracking-widest text-[#FF2A2A] font-bold">SOFTWARE ENGINEERING</span>
               <span className="text-[9px] text-zinc-500 font-mono">EST. 2023</span>
             </div>
 
             {/* Profile Photo Wrapper */}
             <div className="w-56 h-60 bg-zinc-800 border border-zinc-700 rounded-xl overflow-hidden shadow-inner relative group">
               <img 
-                src="/image_pose_2.png" 
+                src="/image_pose_1.png"
                 alt="Niranjana L I"
                 className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
               />
               <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent py-2 text-center">
-                <span className="text-[10px] uppercase font-bold tracking-[0.2em] text-[#FF2A2A]">Niranjana L I</span>
+                <span className="text-[10px] uppercase font-bold tracking-[0.2em] text-[#FF2A2A]">Aspiring Software Engineer</span>
               </div>
             </div>
 
@@ -148,33 +156,33 @@ export default function About() {
             </h2>
             
             <p className="text-lg md:text-xl font-medium leading-relaxed max-w-2xl text-black">
-              I am <span className="font-extrabold uppercase border-b-2 border-black pb-0.5">NIRANJANA L I</span>, an aspiring Software Engineer studying Computer Science & Engineering at **Rathinam Technical Campus** in Coimbatore.
+              I am <span className="font-extrabold uppercase border-b-2 border-black pb-0.5">NIRANJANA L I</span>, an aspiring Software Engineer.
             </p>
 
             <p className="mt-4 text-base md:text-lg leading-relaxed text-black/85 max-w-xl font-light">
-              I specialize in Java, Python, and SQL database management, focusing on building scalable systems. In 2026, I gained hands-on experience as a Data Science intern at **Sabudh Foundation**, cleaning datasets and evaluating predictive machine learning models.
+              Aspiring Software Engineer with a solid foundation in Java, web development, and database management. Passionate about building innovative, scalable solutions while continuously growing technical skills and contributing meaningfully to organizational success.
             </p>
           </motion.div>
 
-          {/* Education & Experience Details Grid */}
+          {/* Profile and certifications */}
           <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-black/15 pt-6 text-black">
             <div>
-              <h4 className="text-xs uppercase font-extrabold tracking-wider text-black/60 mb-2">Education</h4>
-              <p className="font-bold text-sm font-outfit">B.E. Computer Science & Engineering</p>
-              <p className="text-xs text-black/75">Rathinam Technical Campus / 2023 - Present</p>
-              <p className="text-xs font-semibold mt-1">CGPA: 9.00</p>
+              <h4 className="text-xs uppercase font-extrabold tracking-wider text-black/60 mb-2">Professional Title</h4>
+              <p className="font-bold text-sm font-outfit">Aspiring Software Engineer</p>
+              <p className="text-xs text-black/75">Java • Web Development • Database Management</p>
             </div>
             <div>
               <h4 className="text-xs uppercase font-extrabold tracking-wider text-black/60 mb-2">Certifications</h4>
               <ul className="text-xs flex flex-col gap-1.5">
-                <li>&bull; <span className="font-semibold">Generative AI</span> — Udemy</li>
                 <li>&bull; <span className="font-semibold">Introduction to Java</span> — DataCamp</li>
+                <li>&bull; <span className="font-semibold">Data Analytics Job Simulation</span> — Deloitte</li>
               </ul>
             </div>
           </div>
 
           {/* Skills Grid */}
           <motion.div
+            id="skills"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -183,7 +191,7 @@ export default function About() {
           >
             <h3 className="text-xs uppercase font-extrabold tracking-widest text-black/50 mb-4">Core Skills Portfolio</h3>
             
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {skillCategories.map((category) => (
                 <div key={category.title} className="flex flex-col">
                   <span className="text-[10px] font-extrabold uppercase text-black/60 tracking-wider mb-2 font-mono">

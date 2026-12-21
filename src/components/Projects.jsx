@@ -1,17 +1,17 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { ExternalLink, Database, Activity } from "lucide-react";
+import { Activity, Database, GraduationCap, MapPin } from "lucide-react";
 
 export default function Projects() {
   const projects = [
     {
       title: "Smart Prescription Validator with Drug Interaction Checker",
-      subtitle: "Full Stack Web Application",
+      subtitle: "AI-Based Prescription Safety",
       description: [
-        "Built an AI-based prescription analysis system using React.js, Node.js, and PostgreSQL with OCR to extract and validate prescription details.",
-        "Detected potential drug interactions and dosage errors, providing real-time alerts to enhance patient safety and reduce medication mistakes."
+        "Built an AI-based prescription analysis system using OCR to extract and validate prescription details.",
+        "Detects potential drug interactions and dosage errors, with real-time alerts to enhance patient safety and help reduce medication mistakes."
       ],
-      tags: ["React.js", "Node.js", "PostgreSQL", "OCR", "Full Stack"],
+      tags: ["React.js", "Node.js", "PostgreSQL", "OCR"],
       icon: <Activity size={24} className="text-[#FF2A2A]" />
     },
     {
@@ -19,10 +19,30 @@ export default function Projects() {
       subtitle: "Power BI Analytics Project",
       description: [
         "Designed an interactive Power BI dashboard using 1,000+ student records to analyze attendance, academic performance, and grade distribution.",
-        "Generated actionable insights through KPI cards, charts, and filters to support data-driven academic decisions."
+        "Interactive KPI cards, charts, and filters reveal data-driven insights for academic decisions."
       ],
-      tags: ["Power BI", "Data Analysis", "KPI Cards", "Dashboards"],
+      tags: ["Power BI"],
       icon: <Database size={24} className="text-[#FF2A2A]" />
+    },
+    {
+      title: "Tourist - Travel Website",
+      subtitle: "Tenkasi Travel Discovery & Booking",
+      description: [
+        "A multi-page travel website for discovering Tenkasi, with destination filters and detailed views for eight destinations.",
+        "Includes trip-type and package guides, reviews, contact pages, and a multi-step demo booking flow."
+      ],
+      tags: ["React", "TypeScript", "Vite", "React Router", "Motion", "lucide-react"],
+      icon: <MapPin size={24} className="text-[#FF2A2A]" />
+    },
+    {
+      title: "EduMentor - AI-Powered Student Performance Predictor & Personalized Learning Assistant",
+      subtitle: "AI-Powered Educational Application",
+      description: [
+        "Predicts student academic performance using a trained machine learning model and answers academic questions through Retrieval-Augmented Generation (RAG).",
+        "Generates personalized daily study schedules, weekly timetables, and exam preparation strategies."
+      ],
+      tags: ["Python", "Streamlit", "LangChain", "Groq Llama 3.1", "FAISS", "HuggingFace Embeddings", "Scikit-learn", "Pandas", "NumPy"],
+      icon: <GraduationCap size={24} className="text-[#FF2A2A]" />
     }
   ];
 
@@ -44,7 +64,7 @@ export default function Projects() {
             Projects Portfolio
           </h2>
           <p className="text-gray-400 font-light text-base max-w-lg mx-auto leading-relaxed">
-            Practical developments solving issues in healthcare workflow validation and data analysis.
+            Four projects spanning healthcare, academic analytics, travel, and personalized learning.
           </p>
         </div>
 
