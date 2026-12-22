@@ -83,7 +83,7 @@ export default function Footer() {
         {/* Center Hero Branding: Massive Typography */}
         <div className="w-full text-center">
           <h2 className="text-[10vw] sm:text-[11vw] md:text-[12vw] font-black font-outfit text-zinc-800/60 lowercase tracking-tighter select-none leading-none border-b border-neutral-900/50 pb-4 whitespace-nowrap">
-            niranjana l  i
+            Niranjana L  I
           </h2>
         </div>
 
