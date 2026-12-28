@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Activity, Database, GraduationCap, MapPin } from "lucide-react";
+import { Activity, Database, MapPin, ShoppingCart } from "lucide-react";
 
 export default function Projects() {
   const projects = [
@@ -12,7 +12,8 @@ export default function Projects() {
         "Detects potential drug interactions and dosage errors, with real-time alerts to enhance patient safety and help reduce medication mistakes."
       ],
       tags: ["React.js", "Node.js", "PostgreSQL", "OCR"],
-      icon: <Activity size={24} className="text-[#FF2A2A]" />
+      icon: <Activity size={24} className="text-[#FF2A2A]" />,
+      liveUrl: "https://prescriptionvalidator.vercel.app"
     },
     {
       title: "Student Performance Analysis Dashboard",
@@ -31,18 +32,20 @@ export default function Projects() {
         "A multi-page travel website for discovering Tenkasi, with destination filters and detailed views for eight destinations.",
         "Includes trip-type and package guides, reviews, contact pages, and a multi-step demo booking flow."
       ],
-      tags: ["React", "TypeScript", "Vite", "React Router", "Motion", "lucide-react"],
-      icon: <MapPin size={24} className="text-[#FF2A2A]" />
+      tags: ["HTML", "CSS", "TypeScript",],
+      icon: <MapPin size={24} className="text-[#FF2A2A]" />,
+      liveUrl: "https://tourist-six-teal.vercel.app/"
     },
     {
-      title: "EduMentor - AI-Powered Student Performance Predictor & Personalized Learning Assistant",
-      subtitle: "AI-Powered Educational Application",
+      title: "E-Commerce Website",
+      subtitle: "Full-Stack Online Shopping Platform",
       description: [
-        "Predicts student academic performance using a trained machine learning model and answers academic questions through Retrieval-Augmented Generation (RAG).",
-        "Generates personalized daily study schedules, weekly timetables, and exam preparation strategies."
+        "Developed a full-stack E-Commerce Website that provides a seamless online shopping experience. The platform allows users to browse products, explore product details, add items to their cart, and place orders.",
+        "It also includes an admin panel for managing products and overseeing store operations, along with backend API integration and database connectivity."
       ],
-      tags: ["Python", "Streamlit", "LangChain", "Groq Llama 3.1", "FAISS", "HuggingFace Embeddings", "Scikit-learn", "Pandas", "NumPy"],
-      icon: <GraduationCap size={24} className="text-[#FF2A2A]" />
+      tags: ["JavaScript", "Node.js", "PostgreSQL", "Express.js","Prisma"],
+      icon: <ShoppingCart size={24} className="text-[#FF2A2A]" />,
+      liveUrl: "https://ecommerceewebsite.vercel.app/"
     }
   ];
 
@@ -64,7 +67,7 @@ export default function Projects() {
             Projects Portfolio
           </h2>
           <p className="text-gray-400 font-light text-base max-w-lg mx-auto leading-relaxed">
-            Four projects spanning healthcare, academic analytics, travel, and personalized learning.
+            Four projects spanning healthcare, academic analytics, travel, and e-commerce.
           </p>
         </div>
 
@@ -113,15 +116,27 @@ export default function Projects() {
               </div>
 
               {/* Tags */}
-              <div className="flex flex-wrap gap-2 pt-4 border-t border-white/5">
-                {proj.tags.map((tag) => (
-                  <span 
-                    key={tag}
-                    className="text-[10px] font-semibold font-mono bg-white/5 border border-white/10 text-neutral-300 py-1 px-2.5 rounded-md"
+              <div className="pt-4 border-t border-white/5">
+                <div className="flex flex-wrap gap-2">
+                  {proj.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="text-[10px] font-semibold font-mono bg-white/5 border border-white/10 text-neutral-300 py-1 px-2.5 rounded-md"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+                {proj.liveUrl && (
+                  <a
+                    href={proj.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center mt-5 rounded-full bg-[#FF2A2A] px-5 py-2.5 text-sm font-bold text-white transition-colors duration-200 hover:bg-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF2A2A]"
                   >
-                    {tag}
-                  </span>
-                ))}
+                    Live Demo
+                  </a>
+                )}
               </div>
             </motion.div>
           ))}
